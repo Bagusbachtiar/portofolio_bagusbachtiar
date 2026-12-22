@@ -253,6 +253,28 @@ const projectData = {
             'Created RESTful API endpoints for potential mobile app integration',
         ]
     },
+    'appointmentapp': {
+        title: 'Voice AI Receptionistem',
+        tags: ['Node.js', 'Retell AI', 'Google Calendar API', 'REST API', 'Twilio Sip'],
+        images: [
+            { src: 'assets/WAappoint1.jpg', alt: 'Admin Dashboard appointment list' },
+            { src: 'assets/WAappoint2.png', alt: 'Google Calendar booked event' },
+            { src: 'assets/WAappoint3.png', alt: 'Terminal Logs with Live Backend hits' },
+            { src: 'assets/WAappoint4.png', alt: 'Retell Dashboard call Transcript' },
+            { src: 'assets/WAappoint5.png', alt: 'Pipeline' },
+
+        ],
+        role: 'Backend & AI Integration Developer — I was responsible for connecting real-time telephony with our appointment scheduling backend. My work included configuring Twilio Elastic SIP Trunking to route live calls into Retell AI powered by Claude, designing prompt workflows and custom HTTP POST tool functions for checking availability and booking appointments, and wiring the agent into a shared Node.js and Google Calendar API backend with real-time slot conflict validation.',
+        description: 'A real-time Voice AI phone receptionist built to automate clinic appointment scheduling over live phone calls. The system routes inbound calls from Twilio via Elastic SIP Trunking to a Retell AI agent powered by Claude — handling natural conversation, real-time availability checks, and instant appointment booking. Built on a shared Node.js and Google Calendar API backend for reliable, conflict-free scheduling.',
+        contributions: [
+            'Configured Twilio Elastic SIP Trunking to route live inbound phone calls into a Retell AI voice agent powered by Claude',
+            'Designed conversational prompt flows and custom HTTP POST tool functions for real-time slot availability checks and appointment booking',
+            'Integrated Retell AI function payloads with a shared Node.js and Express scheduling backend with zero duplicated calendar logic',
+            'Implemented Google Calendar API event creation and conflict validation to prevent double-bookings during live calls',
+            'Debugged and normalized webhook argument parsing to ensure reliable end-to-end call-to-calendar execution',
+        ]
+
+    },
     'toko': {
         title: 'Sales & Inventory Management System',
         tags: ['PHP', 'Laravel', 'Inventory', 'POS', 'MySQL'],
