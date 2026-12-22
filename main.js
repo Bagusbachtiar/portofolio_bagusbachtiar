@@ -258,10 +258,10 @@ const projectData = {
         tags: ['Node.js', 'Retell AI', 'Google Calendar API', 'REST API', 'Twilio Sip'],
         images: [
             { src: 'assets/WAappoint1.jpg', alt: 'Admin Dashboard appointment list' },
-            { src: 'assets/WAappoint2.png', alt: 'Google Calendar booked event' },
-            { src: 'assets/WAappoint3.png', alt: 'Terminal Logs with Live Backend hits' },
-            { src: 'assets/WAappoint4.png', alt: 'Retell Dashboard call Transcript' },
-            { src: 'assets/WAappoint5.png', alt: 'Pipeline' },
+            { src: 'assets/WAappoint2.jpg', alt: 'Google Calendar booked event' },
+            { src: 'assets/WAappoint3.jpg', alt: 'Terminal Logs with Live Backend hits' },
+            { src: 'assets/WAappoint4.jpg', alt: 'Retell Dashboard call Transcript' },
+            { src: 'assets/WAappoint5.jpg', alt: 'Pipeline' },
 
         ],
         role: 'Backend & AI Integration Developer — I was responsible for connecting real-time telephony with our appointment scheduling backend. My work included configuring Twilio Elastic SIP Trunking to route live calls into Retell AI powered by Claude, designing prompt workflows and custom HTTP POST tool functions for checking availability and booking appointments, and wiring the agent into a shared Node.js and Google Calendar API backend with real-time slot conflict validation.',
