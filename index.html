@@ -243,7 +243,7 @@
                     </div>
                     <h4 class="text-2xl font-bold group-hover:text-accent-blue transition-colors">Voice AI Receptionist</h4>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Real-time AI phone receptionist that answers inbound calls and books appointments automatically. Powered by Twilio SIP trunking and Retell AI for low-latency live voice conversation, connected via custom webhook functions to a shared Node.js and Google Calendar backend.
+                        Real-time AI phone receptionist that answers inbound calls, checks availability, and books appointments automatically. Powered by Twilio SIP and a Retell AI agent running Claude, connected via custom webhook functions to a shared Node.js and Google Calendar backend.
                     </p>
                 </div>
                 <div class="pt-8 flex items-center justify-between">
@@ -297,7 +297,7 @@
                     </div>
                     <h4 class="text-2xl font-bold group-hover:text-accent-blue transition-colors">Multi-Channel AI Appointment Booking System</h4>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Real-time AI phone receptionist that answers inbound calls, checks schedule availability, and books appointments automatically. Powered by Twilio Elastic SIP Trunking and a Retell AI voice agent running Claude for low-latency live conversation, connected via custom POST tool functions to a shared Node.js and Google Calendar backend.
+                        Automated clinic booking system supporting WhatsApp (text & Groq Whisper voice notes via n8n) and live phone calls (Twilio SIP & Retell AI with Claude). Both channels share a unified Node.js and Google Calendar backend for conflict checks, atomic rescheduling, and automated reminders.
                     </p>
                 </div>
                 <div class="pt-8 flex items-center justify-between">
@@ -315,7 +315,7 @@
                         <span
                             class="px-3 py-1 bg-white/5 text-[10px] uppercase rounded-full border border-white/10">WhatsApp API</span>
                     </div>
-                    <button onclick="openProjectModal('multichannel')"
+                     <button onclick="openProjectModal('multichannel')"
                         class="preview-btn flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-accent-blue border border-accent-blue/30 rounded-full hover:bg-accent-blue/10 hover:border-accent-blue/60 transition-all duration-300 group/preview">
                         <svg class="w-3.5 h-3.5 group-hover/preview:scale-110 transition-transform" fill="none"
                             stroke="currentColor" viewBox="0 0 24 24">
