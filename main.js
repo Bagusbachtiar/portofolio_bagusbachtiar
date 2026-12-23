@@ -294,6 +294,22 @@ const projectData = {
             'Connected Twilio Elastic SIP Trunking to a Retell AI voice agent (powered by Claude) with custom HTTP POST tool functions for live phone call bookings',
         ]
     },
+        'jobtracker':{
+        title: 'Go Job Application Tracker & CI/CD Pipeline',
+        tags: ['Go', 'PostgreSQL', 'pgx/v5', 'Docker', 'GitHub Actions', 'Vanilla JS'],
+        images: [
+            { src: 'assets/Jobtracker1.jpg', alt: 'Main Dashboard' },
+        ],
+        role: 'Backend & DevOps Developer — I designed and built this full-stack application from scratch to manage my job search without relying on external frameworks. My work included architecting the RESTful CRUD API using Go 1.22+ net/http routing, configuring Neon PostgreSQL connection pooling with pgxpool, building the dark-mode vanilla JS dashboard, and setting up multi-stage Docker builds with automated GitHub Actions CI.',
+        description: 'A fast, zero-framework job application tracking system powered by Go’s standard library, Neon Serverless PostgreSQL, and a clean dark-mode HTML/CSS/JavaScript interface. Features real-time search, stage filtering, inline status updates, and production-ready DevOps automation via a ~15 MB Alpine Docker image and continuous integration checks.',
+        contributions: [
+            'Built a framework-free CRUD REST API (GET, POST, PUT, DELETE) using Go 1.22+ ServeMux routing and path value parsing',
+            'Configured pgxpool with Neon Serverless PostgreSQL, resolving PgBouncer prepared-statement conflicts (SimpleProtocol) and handling NULL values safely with COALESCE',
+            'Developed a responsive, zero-dependency dark-mode dashboard with live stage counters, search filtering, and inline status dropdown updates',
+            'Packaged the compiled Go binary and static frontend into a minimal ~15 MB multi-stage Alpine Linux Docker container',
+            'Automated code quality and build verification using GitHub Actions CI to run go vet, unit tests (go test), binary compilation, and Docker builds on every push',
+        ],
+    },
 
     'toko': {
         title: 'Sales & Inventory Management System',
