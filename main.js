@@ -226,7 +226,7 @@ const projectData = {
             { src: 'assets/ar-2.jpg', alt: 'AR Sandbox Sensor Setup' },
             { src: 'assets/ar-3.jpg', alt: 'AR Sandbox Therapy in Action' },
         ],
-        role: 'Lead Developer & System Integrator — I was responsible for integrating the Xbox Kinect depth sensor with a projector to create real-time augmented reality topographic maps on a physical sandbox surface. I handled both the hardware integration (calibrating sensors and projector alignment) and the software logic for depth mapping and visual feedback rendering.',
+        role: 'Lead Developer & System Integrator - I was responsible for integrating the Xbox Kinect depth sensor with a projector to create real-time augmented reality topographic maps on a physical sandbox surface. I handled both the hardware integration (calibrating sensors and projector alignment) and the software logic for depth mapping and visual feedback rendering.',
         description: 'An interactive Augmented Reality sandbox designed to support soft motor skill therapy for children. The system uses an Xbox Kinect sensor to capture real-time depth data from sand, which is then processed and projected back as a dynamic topographic visualization. The colored contour lines and virtual water simulation respond instantly to hand and sand movements, creating an engaging therapeutic environment.',
         contributions: [
             'Designed and assembled the complete hardware setup including sandbox frame, Kinect sensor mount, and projector alignment',
@@ -243,7 +243,7 @@ const projectData = {
             { src: 'assets/jidoka-1.jpg', alt: 'Jidoka.id Unit Management' },
             { src: 'assets/jidoka-2.png', alt: 'Jidoka.id Reports' },
         ],
-        role: 'Backend Developer — I was responsible for architecting and developing the entire backend system for this construction housing management platform. My work included designing the database schema, building RESTful APIs, implementing authentication and role-based access control, and creating the admin dashboard for managing housing units, customers, and financial transactions.',
+        role: 'Backend Developer - I was responsible for architecting and developing the entire backend system for this construction housing management platform. My work included designing the database schema, building RESTful APIs, implementing authentication and role-based access control, and creating the admin dashboard for managing housing units, customers, and financial transactions.',
         description: 'A comprehensive backend management system built for a construction housing company. The platform streamlines the entire business workflow — from listing available housing units and managing customer data to tracking payments, generating invoices, and producing financial reports. Built with Laravel for robust performance and maintainability.',
         contributions: [
             'Architected the database schema to handle complex relationships between units, customers, payments, and contractors',
@@ -275,6 +275,21 @@ const projectData = {
         ]
 
     },
+        'multichannel': {
+        title: 'Multi-Channel AI Appointment Booking System',
+        tags: ['Node.js', 'WhatsApp API', 'Retell AI', 'Twilio SIP', 'n8n', 'Google Calendar API', 'Groq Whisper'],
+        role: 'Backend & AI Integration - Developer I architected a unified Node.js and Express scheduling engine powering two independent channels: an action-taking WhatsApp chatbot and a real-time Voice AI phone receptionist. My work included building atomic Google Calendar operations, integrating Groq Whisper voice transcription and n8n workflows, configuring Twilio SIP trunking with Retell AI (powered by Claude), and managing transactional conversation states.',
+        description: 'An end-to-end AI appointment booking system that moves beyond Q&A to take real actions—booking, rescheduling, and canceling clinic appointments directly in Google Calendar via WhatsApp messages, voice notes, or live phone calls. Both channels share a single backend engine with zero duplicated scheduling logic, real-time calendar conflict checks, and automated 24-hour and 2-hour patient reminders.',
+        contributions: [
+            'Architected a unified Node.js and Express booking backend shared by both the WhatsApp bot and Voice AI receptionist to eliminate duplicated scheduling logic',
+            'Implemented atomic Google Calendar API operations (creating and deleting events) alongside real-time slot conflict checks before confirming any booking or reschedule',
+            'Integrated Groq Whisper into the n8n WhatsApp pipeline to transcribe patient voice notes and feed them seamlessly into the booking flow',
+            'Built transactional multi-turn conversation state handling and Redis session deduplication so the bot remembers active bookings across messages',
+            'Configured automated background reminder workflows to notify patients via WhatsApp 24 hours and 2 hours before scheduled appointments',
+            'Connected Twilio Elastic SIP Trunking to a Retell AI voice agent (powered by Claude) with custom HTTP POST tool functions for live phone call bookings',
+        ]
+    },
+
     'toko': {
         title: 'Sales & Inventory Management System',
         tags: ['PHP', 'Laravel', 'Inventory', 'POS', 'MySQL'],
@@ -282,7 +297,7 @@ const projectData = {
             { src: 'assets/toko-1.jpg', alt: 'Sales Transaction View' },
             { src: 'assets/toko-2.jpg', alt: 'Product Management' },
         ],
-        role: 'Full Stack Developer — I designed and built this complete sales and inventory management solution from the ground up. I handled everything from database design and backend API development to the frontend interface. The system was deployed for a real retail business, handling daily transactions, stock management, and supplier coordination.',
+        role: 'Full Stack Developer - I designed and built this complete sales and inventory management solution from the ground up. I handled everything from database design and backend API development to the frontend interface. The system was deployed for a real retail business, handling daily transactions, stock management, and supplier coordination.',
         description: 'A comprehensive shop operations management system that handles the full retail workflow. Features include point-of-sale transaction processing, product categorization with multi-level categories, real-time stock tracking, supplier management, purchase order creation, and detailed sales reporting with date-range filters and export capabilities.',
         contributions: [
             'Designed and implemented the complete database architecture for products, categories, suppliers, and transactions',
