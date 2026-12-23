@@ -278,6 +278,11 @@ const projectData = {
         'multichannel': {
         title: 'Multi-Channel AI Appointment Booking System',
         tags: ['Node.js', 'WhatsApp API', 'Retell AI', 'Twilio SIP', 'n8n', 'Google Calendar API', 'Groq Whisper'],
+        images: [
+            { src: 'assets/Multichannel1.jpg', alt: 'Order Management Dashboard' },
+            { src: 'assets/Multichannel2.jpg', alt: 'WhatsApp Order Flow' },
+            { src: 'assets/Multichannel3.jpg', alt: 'Holiday Calendar' },
+        ],
         role: 'Backend & AI Integration - Developer I architected a unified Node.js and Express scheduling engine powering two independent channels: an action-taking WhatsApp chatbot and a real-time Voice AI phone receptionist. My work included building atomic Google Calendar operations, integrating Groq Whisper voice transcription and n8n workflows, configuring Twilio SIP trunking with Retell AI (powered by Claude), and managing transactional conversation states.',
         description: 'An end-to-end AI appointment booking system that moves beyond Q&A to take real actions—booking, rescheduling, and canceling clinic appointments directly in Google Calendar via WhatsApp messages, voice notes, or live phone calls. Both channels share a single backend engine with zero duplicated scheduling logic, real-time calendar conflict checks, and automated 24-hour and 2-hour patient reminders.',
         contributions: [
