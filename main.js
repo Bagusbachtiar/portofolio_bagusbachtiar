@@ -311,6 +311,23 @@ const projectData = {
         ],
     },
 
+        'handbook':{
+        title: 'Go Backend Fundamentals & Testing Handbook',
+        tags: ['Go', 'net/http', 'testing', 'Middleware', 'Standard Library'],
+        images: [
+            { src: 'assets/go1.png', alt: 'Go Language' },
+        ],
+        role: 'Developer — I built this structured repository module by module to practice core Go mechanics, HTTP middleware design, and table-driven unit testing using only Go’s standard library. Each topic pairs runnable code examples with written technical documentation in my own words.',
+        description: 'A progressive collection of runnable Go modules and technical study notes covering control flow, slices and maps, pointer vs. value receivers, implicit interfaces, sentinel error handling, net/http middleware wrappers, and table-driven unit tests.',
+        contributions: [
+            'Practiced Go control flow, strict static typing, block scoping, and multi-way branching through small standalone CLI programs',
+            'Implemented dynamic slice filtering, map lookups with the comma-ok idiom, and value vs. pointer receiver methods on custom structs',
+            'Designed decoupled components using Go’s implicit interfaces and explicit sentinel error checks (errors.New and errors.Is)',
+            'Built composable net/http middleware wrappers for request latency logging and header-based API key authentication',
+            'Wrote table-driven unit tests using Go’s testing package and t.Run subtests to verify business logic across multiple edge cases',
+        ],
+    },
+
     'toko': {
         title: 'Sales & Inventory Management System',
         tags: ['PHP', 'Laravel', 'Inventory', 'POS', 'MySQL'],
