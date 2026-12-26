@@ -328,6 +328,26 @@ const projectData = {
         ],
     },
 
+        'multitenant':  {
+        title: 'Multi Tenant AI Agent (RAG Service)',
+        tags: ['FastAPI', 'Python', 'PostgreSQL', 'pgvector', 'Ollama', 'Redis', 'WhatsApp API'],
+        images: [
+            { src: 'assets/multi1.png', alt: 'Rag Documents' },
+            { src: 'assets/multi2.png', alt: 'Web Chat with Tenant option' },
+            { src: 'assets/multi3.png', alt: 'Wa Chat Integrated' },
+        ],
+        role: 'Backend & AI Developer I built this multi-tenant Retrieval-Augmented Generation (RAG) backend to explore database-level tenant isolation, vector search, and local LLM orchestration. My work included designing the FastAPI service, implementing PostgreSQL Row-Level Security (RLS) policies, setting up pgvector HNSW indexing, adding Redis rate limiting, and connecting Meta WhatsApp Cloud API webhooks.',
+        description: 'A multi-tenant RAG backend service where each organization gets a strictly isolated knowledge base to upload documents and receive grounded AI answers via REST API or WhatsApp. Enforces tenant data boundaries at the PostgreSQL layer using Row-Level Security alongside local Ollama embeddings and LLM inference.',
+        contributions: [
+            'Enforced strict tenant data isolation at the database level using PostgreSQL Row-Level Security (RLS) and non-superuser session variables',
+            'Built an async document ingestion pipeline with section-aware chunking, 768-dimensional embeddings (nomic-embed-text via Ollama), and pgvector HNSW cosine similarity search',
+            'Implemented X-Api-Key tenant authentication, structured request logging, and Redis-backed rate limiting (60 requests/minute per tenant)',
+            'Integrated Meta WhatsApp Cloud API webhooks to verify, parse, and answer customer messages directly from a tenant’s knowledge base',
+            'Managed database schema and RLS policy migrations using Alembic with containerized PostgreSQL and Redis via Docker',
+        ],
+    },
+
+
     'toko': {
         title: 'Sales & Inventory Management System',
         tags: ['PHP', 'Laravel', 'Inventory', 'POS', 'MySQL'],
